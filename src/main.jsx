@@ -5,7 +5,7 @@ function App() {
   return (
     <main>
       <h1>Rillo deployment demo</h1>
-      <p>First publication</p>
+      <p>Automatically deployed from GitHub</p>
     </main>
   );
 }
